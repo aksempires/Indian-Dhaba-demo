@@ -1,0 +1,130 @@
+<!DOCTYPE html><html lang="hi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Indian Dhaba</title><style>
+*{margin:0;padding:0;box-sizing:border-box}body{font-family:system-ui,sans-serif;background:#fff7ef;color:#2b1a10;line-height:1.5;padding-bottom:5rem}
+header{position:sticky;top:0;z-index:9;display:flex;justify-content:space-between;align-items:center;padding:.8rem 1rem;background:#fff7ef;border-bottom:1px solid #f0e0d2}
+.logo{font-weight:800;color:#e2571e}.tb{font-size:.8rem;border:1px solid #e2571e;color:#e2571e;padding:.25rem .65rem;border-radius:99px;font-weight:800}
+.hero{text-align:center;padding:1.8rem 1rem}.hero h1{color:#e2571e;font-size:1.7rem}.hero p{color:#8a7466;margin:.3rem 0 .8rem}
+.tf{display:inline-block;background:#fff;padding:.45rem .9rem;border-radius:10px;border:1px solid #f0e0d2;font-weight:800;color:#e2571e}
+h2.s{max-width:900px;margin:0 auto;padding:1.2rem 1rem .2rem}.cats{display:flex;gap:.4rem;overflow-x:auto;padding:.8rem 1rem .4rem;max-width:900px;margin:0 auto}
+.cat{white-space:nowrap;border:1px solid #f0e0d2;background:#fff;color:#8a7466;padding:.35rem .8rem;border-radius:99px;cursor:pointer;font-size:.82rem}
+.cat.on{background:#e2571e;color:#fff;border-color:#e2571e}
+.mg{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:.85rem;max-width:900px;margin:0 auto;padding:.9rem 1rem 2rem}
+.mi{background:#fff;border:1px solid #f0e0d2;border-radius:12px;padding:.85rem;display:flex;flex-direction:column;gap:.25rem}
+.mi h3{font-size:.95rem}.mi .d{color:#8a7466;font-size:.8rem;flex:1}.mb{display:flex;justify-content:space-between;align-items:center;margin-top:.4rem}
+.p{font-weight:800;color:#e2571e}.ab{background:#fff;border:1.5px solid #e2571e;color:#e2571e;padding:.25rem .75rem;border-radius:7px;font-weight:700;cursor:pointer;font-size:.82rem}
+.qb{width:26px;height:26px;border-radius:7px;border:none;background:#e2571e;color:#fff;font-weight:800;cursor:pointer}.qc{display:flex;align-items:center;gap:.35rem}
+.cb{position:fixed;left:50%;bottom:.8rem;transform:translate(-50%,200%);width:min(480px,calc(100% - 2rem));background:#e2571e;color:#fff;border-radius:12px;padding:.65rem 1rem;display:flex;justify-content:space-between;align-items:center;transition:.25s;z-index:9}
+.cb.on{transform:translate(-50%,0)}.cb button{background:#fff;color:#e2571e;border:none;padding:.45rem .9rem;border-radius:8px;font-weight:800;cursor:pointer}
+.ov{position:fixed;inset:0;background:rgba(0,0,0,.5);opacity:0;pointer-events:none;transition:.25s;z-index:10}.ov.on{opacity:1;pointer-events:auto}
+.dr{position:fixed;top:0;right:0;height:100%;width:min(360px,100%);background:#fff;z-index:11;transform:translateX(100%);transition:.25s;display:flex;flex-direction:column}.dr.on{transform:translateX(0)}
+.dh{padding:.9rem 1rem;border-bottom:1px solid #f0e0d2;display:flex;justify-content:space-between;align-items:center}.dbd{flex:1;overflow-y:auto;padding:.9rem 1rem}
+.df{padding:.9rem 1rem;border-top:1px solid #f0e0d2}.x{background:none;border:none;font-size:1.5rem;cursor:pointer;color:#8a7466}
+.tot{display:flex;justify-content:space-between;font-weight:800;font-size:1.05rem;margin-bottom:.6rem}
+.pb{width:100%;background:#e2571e;color:#fff;border:none;padding:.8rem;border-radius:10px;font-weight:800;cursor:pointer}.lb{width:100%;background:none;border:none;color:#8a7466;font-size:.8rem;cursor:pointer;margin-top:.4rem;text-decoration:underline}
+.cr{display:flex;justify-content:space-between;align-items:center;padding:.55rem 0;border-bottom:1px dashed #f0e0d2}.cr:last-child{border:none}
+.md{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:20;display:none;align-items:center;justify-content:center;padding:1rem}.md.on{display:flex}
+.mb2{background:#fff;border-radius:14px;width:min(440px,100%);max-height:90vh;overflow-y:auto;padding:1.1rem}
+.f{margin-bottom:.75rem}.f label{display:block;font-size:.83rem;font-weight:700;margin-bottom:.25rem}
+.f input,.f textarea{width:100%;padding:.5rem .65rem;border:1px solid #f0e0d2;border-radius:8px;font-size:.9rem}.f textarea{min-height:50px}
+.po{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}.po label{position:relative}.po input{position:absolute;opacity:0}
+.po span{display:block;text-align:center;padding:.6rem;border:1.5px solid #f0e0d2;border-radius:8px;cursor:pointer;font-weight:700;font-size:.85rem}
+.po input:checked+span{border-color:#e2571e;background:#fff3ec;color:#e2571e}
+.ub{background:#f6f9ff;border:1px dashed #b9cdf5;border-radius:10px;padding:.8rem;margin-bottom:.75rem;display:none}.ub.on{display:block}
+.ui{background:#fff;border:1px solid #f0e0d2;border-radius:8px;padding:.45rem .65rem;font-weight:700;margin:.45rem 0;font-size:.85rem;word-break:break-all}
+.ub a{display:block;text-align:center;background:#0b74ff;color:#fff;text-decoration:none;padding:.6rem;border-radius:8px;font-weight:700;font-size:.88rem}
+.rv{max-width:900px;margin:0 auto;padding:1.5rem 1rem}.avg{display:flex;gap:.75rem;align-items:center;margin:.6rem 0 1rem}
+.an{font-size:1.7rem;font-weight:800;color:#e2571e}.as{color:#f5a623;letter-spacing:1px}.ac{font-size:.78rem;color:#8a7466}
+.rf{background:#fff;border:1px solid #f0e0d2;border-radius:12px;padding:1rem;max-width:500px;margin-bottom:1.2rem}
+.st{display:flex;gap:.2rem;font-size:1.8rem;cursor:pointer}.st span{color:#ddd}.st span.on{color:#f5a623}
+.rl{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:.8rem}
+.rc{background:#fff;border:1px solid #f0e0d2;border-radius:12px;padding:.85rem}.rh{display:flex;justify-content:space-between;margin-bottom:.25rem}
+.rn{font-weight:700;font-size:.88rem}.rs{color:#f5a623;font-size:.82rem}.rt{color:#8a7466;font-size:.85rem}.rd{color:#bbb;font-size:.7rem;margin-top:.3rem}
+footer{text-align:center;padding:1.4rem;color:#8a7466;font-size:.82rem;border-top:1px solid #f0e0d2}
+.tst{position:fixed;left:50%;bottom:4.8rem;transform:translate(-50%,20px);background:#2b1a10;color:#fff;padding:.6rem 1.1rem;border-radius:99px;font-size:.82rem;z-index:30;opacity:0;pointer-events:none;transition:.25s}.tst.on{opacity:1;transform:translate(-50%,0)}
+</style></head><body>
+<header><div class="logo">🛕 Indian Dhaba</div><span class="tb">Table 1</span></header>
+<section class="hero"><h1>Indian Dhaba</h1><p>Ghar jaisa khana, dhaba jaisa swaad 🍛</p><div class="tf">🍽️ Table No: 1</div></section>
+<section><h2 class="s">📋 Menu</h2><nav class="cats" id="cats"></nav><div class="mg" id="menu"></div></section>
+<section class="rv"><h2>⭐ Reviews</h2><div class="avg"><span class="an" id="an">0.0</span><div><div class="as" id="as">☆☆☆☆☆</div><div class="ac" id="ac">0 reviews</div></div></div>
+<div class="rf"><div class="f"><label>Rating</label><div class="st" id="stars"><span data-v="1">★</span><span data-v="2">★</span><span data-v="3">★</span><span data-v="4">★</span><span data-v="5">★</span></div></div>
+<div class="f"><label>Aapka Naam</label><input id="rn" maxlength="40"></div>
+<div class="f"><label>Review</label><textarea id="rt" maxlength="300"></textarea></div>
+<button class="pb" id="rsub">Review Submit Karein</button></div><div class="rl" id="rl"></div></section>
+<footer><p>🛕 <b>Indian Dhaba</b> · 📞 +91 96301 15035</p><button onclick="dl()" style="margin-top:.5rem;background:#fff;border:1px solid #f0e0d2;color:#8a7466;padding:.35rem .8rem;border-radius:8px;font-size:.75rem;cursor:pointer">⬇️ Download HTML</button></footer>
+<div class="cb" id="cb"><div><div style="font-size:.75rem" id="cbn">0 items</div><b id="cbt">₹0</b></div><button id="cbb">View Cart →</button></div>
+<div class="ov" id="ov"></div>
+<aside class="dr" id="dr"><div class="dh"><b>🛒 Aapka Order</b><button class="x" id="dx">×</button></div><div class="dbd" id="dbd"></div><div class="df"><div class="tot"><span>Total</span><span id="ct">₹0</span></div><button class="pb" id="cbtn">Order Confirm Karein →</button><button class="lb" id="clr">Cart khali karein</button></div></aside>
+<div class="md" id="md"><div class="mb2"><div style="display:flex;justify-content:space-between;margin-bottom:.8rem"><b id="mt">Order Confirm Karein</b><button class="x" id="mx">×</button></div>
+<div id="fv"><div class="tot" style="font-size:.9rem"><span>Table 1</span><span id="mtot">₹0</span></div>
+<div class="f"><label>Aapka Naam (optional)</label><input id="cn" maxlength="40"></div>
+<div class="f"><label>Payment</label><div class="po"><label><input type="radio" name="pay" value="cash" checked><span>💵 Cash</span></label><label><input type="radio" name="pay" value="online"><span>📲 Online UPI</span></label></div></div>
+<div class="ub" id="ub"><div style="font-size:.85rem;font-weight:700">Pay ₹<span id="ua">0</span></div><div class="ui">q149182012@ybl</div><a id="ubtn" href="#">UPI App se Pay Karein</a>
+<label style="display:flex;gap:.45rem;font-size:.82rem;color:#8a7466;margin-top:.45rem"><input type="checkbox" id="up"> Payment ho gaya</label></div>
+<div class="f"><label>Note</label><textarea id="on" placeholder="kam mirchi..."></textarea></div>
+<button class="pb" id="sb">📲 WhatsApp par Order Bhejein</button><p style="font-size:.72rem;color:#8a7466;text-align:center;margin-top:.45rem">WhatsApp khulega → Send dabayein</p></div>
+<div id="pv" style="display:none"><div style="text-align:center;margin-bottom:.9rem"><div style="font-size:2.2rem">📲</div><p style="font-size:.88rem;color:#8a7466">WhatsApp me <b>Send</b> dabayein</p></div>
+<a id="mwl" href="#" target="_blank" style="display:block;text-align:center;background:#1a8f3c;color:#fff;padding:.75rem;border-radius:10px;font-weight:800;text-decoration:none;margin-bottom:.5rem">📲 WhatsApp Kholo</a>
+<button class="pb" id="cmb" style="background:#fff;color:#e2571e;border:1.5px solid #e2571e;margin-bottom:.5rem">📋 Message Copy</button>
+<button class="pb" id="done" style="background:#1a8f3c">✅ Maine Send kar diya</button></div></div></div>
+<div class="tst" id="tst"></div>
+<script>
+const WA="919630115035",UPI="q149182012@ybl",UPIN="Indian Dhaba";
+const RAW="s1,Starters,Paneer Tikka,Tandoori 8 pcs,220,1;s2,Starters,Chicken Tikka,Boneless 8 pcs,280,0;s3,Starters,Tandoori Chicken,Half char-grilled,320,0;s4,Starters,Chilli Paneer,Dry Indo-Chinese,200,1;s5,Starters,Seekh Kebab,Mutton 4 pcs,250,0;s6,Starters,Veg Spring Roll,Crispy 4 pcs,150,1;m1,Main,Dal Makhani,Slow cooked,200,1;m2,Main,Kadai Paneer,Kadai masala,240,1;m3,Main,Paneer Butter Masala,Creamy gravy,250,1;m4,Main,Mix Veg,Seasonal,190,1;m5,Main,Butter Chicken,Dhaba special,340,0;m6,Main,Chicken Curry,Desi 4 pcs,300,0;b1,Breads,Tandoori Roti,1 pc,15,1;b2,Breads,Butter Naan,1 pc,45,1;b3,Breads,Laccha Paratha,1 pc,50,1;b4,Breads,Stuffed Kulcha,Aloo/paneer,70,1;r1,Rice,Jeera Rice,Basmati,120,1;r2,Rice,Veg Pulao,With raita,160,1;r3,Rice,Steamed Rice,Plain,90,1;r4,Rice,Chicken Biryani,Dum style,300,0;r5,Rice,Egg Biryani,With raita,220,0;t1,Thali,Veg Thali,Dal sabzi roti rice,200,1;t2,Thali,Non-Veg Thali,Chicken roti rice,320,0;t3,Thali,Special Thali,Paneer dal naan,350,1;c1,Chinese,Veg Manchurian,Dry/gravy,190,1;c2,Chinese,Veg Fried Rice,Spring onion,170,1;c3,Chinese,Chicken Chowmein,Street style,220,0;c4,Chinese,Chilli Chicken,Dry spicy,280,0;d1,Bev,Masala Chai,Kadak,30,1;d2,Bev,Sweet Lassi,Thick,80,1;d3,Bev,Buttermilk,Chaas,50,1;d4,Bev,Cold Drink,250ml,40,1;d5,Bev,Lime Soda,Sweet/salted,70,1;w1,Sweets,Gulab Jamun,2 pcs,80,1;w2,Sweets,Gajar Halwa,Seasonal,120,1;w3,Sweets,Kheer,Chilled,100,1";
+const MENU=RAW.split(";").map(x=>{const a=x.split(",");return{id:a[0],c:a[1],n:a[2],d:a[3],p:+a[4],v:+a[5]}});
+let cart={},cat="All",stars=0,lmsg="";
+try{cart=JSON.parse(localStorage.getItem("dc"))||{}}catch(e){}
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+let tt;function tst(m){$("tst").textContent=m;$("tst").classList.add("on");clearTimeout(tt);tt=setTimeout(()=>$("tst").classList.remove("on"),3000)}
+function sv(){try{localStorage.setItem("dc",JSON.stringify(cart))}catch(e){}}
+const tot=()=>Object.entries(cart).reduce((s,[k,q])=>{const i=MENU.find(x=>x.id===k);return s+(i?i.p*q:0)},0);
+const cnt=()=>Object.values(cart).reduce((a,b)=>a+b,0);
+function wa(phone,text){
+  const url="https://wa.me/"+phone+"?text="+encodeURIComponent(text);
+  const a=document.createElement("a");a.href=url;a.target="_blank";a.rel="noopener";document.body.appendChild(a);a.click();setTimeout(()=>a.remove(),200);
+}
+function cats(){const cs=["All",...new Set(MENU.map(i=>i.c))];$("cats").innerHTML=cs.map(c=>`<button class="cat${c===cat?" on":""}" data-c="${c}">${c}</button>`).join("");$("cats").onclick=e=>{const b=e.target.closest(".cat");if(!b)return;cat=b.dataset.c;cats();menu()}}
+function menu(){const items=cat==="All"?MENU:MENU.filter(i=>i.c===cat);$("menu").innerHTML=items.map(i=>{const q=cart[i.id];return `<div class="mi"><h3>${i.v?"🟢":"🔴"} ${esc(i.n)}</h3><p class="d">${esc(i.d)}</p><div class="mb"><span class="p">₹${i.p}</span><div class="qc" data-id="${i.id}">${q?`<button class="qb" data-a="m">−</button><span>${q}</span><button class="qb" data-a="p">+</button>`:`<button class="ab" data-a="p">+ Add</button>`}</div></div></div>`}).join("")}
+function add(id){if(!MENU.find(x=>x.id===id))return;cart[id]=(cart[id]||0)+1;sv();menu();cartUI();bar()}
+function rem(id){if(!cart[id])return;cart[id]--;if(cart[id]<=0)delete cart[id];sv();menu();cartUI();bar()}
+function bar(){$("cb").classList.toggle("on",cnt()>0);$("cbn").textContent=cnt()+" items";$("cbt").textContent="₹"+tot()}
+function cartUI(){const ids=Object.keys(cart);$("dbd").innerHTML=ids.length?ids.map(id=>{const i=MENU.find(x=>x.id===id),q=cart[id];if(!i)return"";return `<div class="cr" data-id="${id}"><div><div style="font-weight:700;font-size:.88rem">${esc(i.n)}</div><div style="font-size:.76rem;color:#8a7466">₹${i.p} × ${q} = <b style="color:#e2571e">₹${i.p*q}</b></div></div><div class="qc"><button class="qb" data-a="m">−</button><span>${q}</span><button class="qb" data-a="p">+</button></div></div>`}).join(""):`<div style="text-align:center;color:#8a7466;padding:1.8rem 0">🛒 Cart khali hai</div>`;$("ct").textContent="₹"+tot()}
+$("menu").onclick=e=>{const b=e.target.closest("button[data-a]");if(!b)return;const id=b.closest("[data-id]").dataset.id;b.dataset.a==="p"?add(id):rem(id)};
+$("dbd").onclick=e=>{const b=e.target.closest("button[data-a]");if(!b)return;const id=b.closest("[data-id]").dataset.id;b.dataset.a==="p"?add(id):rem(id)};
+$("cbb").onclick=()=>{$("dr").classList.add("on");$("ov").classList.add("on")};
+const closeD=()=>{$("dr").classList.remove("on");$("ov").classList.remove("on")};
+$("dx").onclick=closeD;$("ov").onclick=closeD;
+$("clr").onclick=()=>{cart={};sv();menu();cartUI();bar();tst("Cart khali ho gaya")};
+function openM(){$("mtot").textContent="₹"+tot();$("fv").style.display="block";$("pv").style.display="none";$("mt").textContent="Order Confirm Karein";$("md").classList.add("on");upd()}
+function closeM(){$("md").classList.remove("on");$("fv").style.display="block";$("pv").style.display="none";$("mt").textContent="Order Confirm Karein"}
+$("cbtn").onclick=()=>{if(!Object.keys(cart).length){tst("Pehle items add karein");return}closeD();openM()};
+$("mx").onclick=closeM;$("md").onclick=e=>{if(e.target.id==="md")closeM()};
+document.querySelectorAll('input[name="pay"]').forEach(r=>r.onchange=()=>{const on=document.querySelector('input[name="pay"]:checked').value==="online";$("ub").classList.toggle("on",on);upd()});
+function upd(){const t=tot();$("ua").textContent=t;$("ubtn").href="upi://pay?pa="+encodeURIComponent(UPI)+"&pn="+encodeURIComponent(UPIN)+"&am="+t+"&cu=INR&tn="+encodeURIComponent("Table 1")}
+$("sb").onclick=async()=>{
+  const pay=document.querySelector('input[name="pay"]:checked').value,name=$("cn").value.trim(),notes=$("on").value.trim(),paid=$("up").checked,t=tot();
+  const lines=Object.keys(cart).map((id,i)=>{const x=MENU.find(m=>m.id===id);return `${i+1}. ${x.n} × ${cart[id]} — ₹${x.p*cart[id]}`}).join("\n");
+  const pt=pay==="cash"?"💵 Cash (bill par)":"📲 Online UPI "+(paid?"✅ Payment ho gaya":"⏳ Payment pending");
+  const msg=`🧾 *नया ऑर्डर — Indian Dhaba*\n\n🍽️ *Table No:* 1\n👤 *Name:* ${name||"Guest"}\n\n*ऑर्डर:*\n${lines}\n\n💰 *Total: ₹${t}*\n💳 *Payment:* ${pt}${notes?`\n📝 *Note:* ${notes}`:""}\n\n_Dhanyavaad! 🙏_`;
+  lmsg=msg;try{await navigator.clipboard.writeText(msg)}catch(e){}
+  wa(WA,msg);
+  $("fv").style.display="none";$("pv").style.display="block";$("mt").textContent="WhatsApp par Bhejein";
+  $("mwl").href="https://wa.me/"+WA+"?text="+encodeURIComponent(msg);
+};
+$("cmb").onclick=async()=>{try{await navigator.clipboard.writeText(lmsg);tst("Message copy ho gaya ✅")}catch(e){tst("Copy nahi hua")}};
+$("done").onclick=()=>{cart={};sv();menu();cartUI();bar();closeM();tst("Order bhej diya! Naya order karne ke liye items chunein.");$("menu").scrollIntoView({behavior:"smooth"})};
+const RK="dr",SEED=[{name:"Rahul Sharma",rating:5,text:"Butter chicken ekdum lajawab!",date:"12 Jan 2025"},{name:"Priya Verma",rating:4,text:"Dal makhani aur butter naan best hai.",date:"8 Jan 2025"}];
+function gr(){try{const r=JSON.parse(localStorage.getItem(RK));if(Array.isArray(r))return r}catch(e){}return SEED}
+function sr(l){try{localStorage.setItem(RK,JSON.stringify(l))}catch(e){}}
+function rv(){const l=gr(),avg=l.length?l.reduce((s,r)=>s+r.rating,0)/l.length:0;$("an").textContent=avg.toFixed(1);const rd=Math.round(avg);$("as").textContent="★".repeat(rd)+"☆".repeat(5-rd);$("ac").textContent=l.length+" reviews";$("rl").innerHTML=l.length?l.slice().reverse().map(r=>`<div class="rc"><div class="rh"><span class="rn">${esc(r.name)}</span><span class="rs">${"★".repeat(r.rating)}${"☆".repeat(5-r.rating)}</span></div><p class="rt">${esc(r.text)}</p><div class="rd">${esc(r.date||"")}</div></div>`).join(""):`<p style="color:#8a7466">Abhi koi review nahi</p>`}
+const sEls=document.querySelectorAll("#stars span");
+sEls.forEach(s=>s.onclick=()=>{stars=+s.dataset.v;sEls.forEach(x=>x.classList.toggle("on",+x.dataset.v<=stars))});
+$("rsub").onclick=()=>{
+  const n=$("rn").value.trim(),t=$("rt").value.trim();
+  if(!stars){tst("Star rating select karein");return}if(!n){tst("Apna naam likhein");return}if(!t){tst("Review likhein");return}
+  const l=gr();l.push({name:n,rating:stars,text:t,date:new Date().toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"})});sr(l);rv();
+  wa(WA,`⭐ *नया Review — Indian Dhaba*\n\n👤 ${n}\n⭐ ${"★".repeat(stars)}${"☆".repeat(5-stars)} (${stars}/5)\n\n${t}`);
+  $("rn").value="";$("rt").value="";stars=0;sEls.forEach(x=>x.classList.remove("on"));tst("Review ke liye dhanyavaad! 🙏");
+};
+function dl(){try{const html="<!DOCTYPE html>\n"+document.documentElement.outerHTML;const blob=new Blob([html],{type:"text/html;charset=utf-8"});const url=URL.createObjectURL(blob);const a=document.createElement("a");a.href=url;a.download="index.html";document.body.appendChild(a);a.click();document.body.removeChild(a);setTimeout(()=>URL.revokeObjectURL(url),2000);tst("✅ index.html download ho gaya")}catch(e){tst("Download failed: "+e.message)}}
+cats();menu();cartUI();bar();rv();
+</script></body></html>
